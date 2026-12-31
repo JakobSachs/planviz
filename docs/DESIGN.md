@@ -29,7 +29,7 @@ Strict JSON, version 1: `title`, optional `status`, `summary`, `source_note`, `v
 - A code detail carries `path`, optional `lines`, `language`, `snippet` or unified `diff`, optional `detail`, optional `commit`, or `proposed: true` for authored sketches. Excerpts travel inside the HTML; reading needs no repository.
 - Sections order `prose`, `diagram`, `takeaway`, `evidence`, `depth`, `check` and `link` blocks. Inline formatting is limited to `**strong**`, `` `code` ``, `==mark==` and `{{role:term}}`; raw HTML is never accepted.
 
-Roles are `kernel`, `extension`, `client`, `durable`, `ephemeral`, `boundary`, `warning` and `neutral`. Node states, ports and item details are defined in [SKILL.md](SKILL.md).
+Roles are `kernel`, `extension`, `client`, `durable`, `ephemeral`, `boundary`, `warning` and `neutral`. Node states, ports and item details are defined in [SKILL.md](../SKILL.md).
 
 ## Visual system
 

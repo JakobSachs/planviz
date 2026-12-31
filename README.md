@@ -2,17 +2,11 @@
 
 Planviz turns a technical plan into one self-contained offline HTML document: short prose, explanatory SVG diagrams and collapsible code evidence. This repository contains both the `planviz` CLI and the `presenting-plans` agent skill ([SKILL.md](SKILL.md)).
 
-![Architecture review example](docs/screenshots/architecture-review.png)
+[![Architecture review before/after figure](docs/screenshots/architecture-review.png)](examples/architecture-review.html)
 
-*Rendered from [`examples/architecture-review.json`](examples/architecture-review.json).*
+[![Atomic handoff retry-branches figure](docs/screenshots/atomic-handoff.png)](examples/atomic-handoff.html)
 
-![Atomic handoff example](docs/screenshots/atomic-handoff.png)
-
-*Rendered from [`examples/atomic-handoff.json`](examples/atomic-handoff.json).*
-
-![Task evidence example on a phone](docs/screenshots/task-evidence-mobile.png)
-
-*Rendered from [`examples/task-evidence.json`](examples/task-evidence.json) at phone width.*
+*Figures from the [architecture review](examples/architecture-review.html) and [atomic handoff](examples/atomic-handoff.html) examples.*
 
 ## Use
 
@@ -38,7 +32,7 @@ Each HTML has its JSON source beside it.
 
 A plan is strict JSON: a title and summary, declared diagram views (`node`, `edge`, `group`, `note`, `stack`) and ordered sections (`prose`, `diagram`, `takeaway`, `evidence`, `depth`, `check`, `link`). Inline text supports `**strong**`, `` `code` ``, `==highlight==` and `{{role:term}}`. Views can declare a `compact` variant for phones. Routed geometry is linted at build time: overlapping nodes, arrows through nodes, backwards or too-short arrows, and colliding labels fail the build.
 
-The [skill reference](SKILL.md) covers the schema and authoring workflow. [DESIGN.md](DESIGN.md) records the renderer architecture and visual system, and [ARCHITECTURE-REVIEW.md](ARCHITECTURE-REVIEW.md) describes the review-document template.
+The [skill reference](SKILL.md) covers the schema and authoring workflow. [DESIGN.md](docs/DESIGN.md) records the renderer architecture and visual system, and [ARCHITECTURE-REVIEW.md](docs/ARCHITECTURE-REVIEW.md) describes the review-document template.
 
 ## Development
 

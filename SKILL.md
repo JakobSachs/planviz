@@ -103,6 +103,6 @@ Inline formatting is limited to `**strong**`, `` `code` ``, `==highlight==` and 
 
 ## Related skills and references
 
-Before authoring, load every installed skill relevant to the document, whatever it is named: composing figures, writing prose a human reads, making a document survive an interrupted reader, and checking a UI-like artifact on small screens. Follow them as primary guidance; this skill adds the planviz contract on top. For an architecture review, follow [`ARCHITECTURE-REVIEW.md`](ARCHITECTURE-REVIEW.md).
+Before authoring, load every installed skill relevant to the document, whatever it is named: composing figures, writing prose a human reads, making a document survive an interrupted reader, and checking a UI-like artifact on small screens. Follow them as primary guidance; this skill adds the planviz contract on top. For an architecture review, follow [`ARCHITECTURE-REVIEW.md`](docs/ARCHITECTURE-REVIEW.md).
 
-Worked references: `examples/architecture-review.json` (graph collapse, cross-section and mass stacks with code evidence), `examples/atomic-handoff.json` (two-log commit and retry branches), `examples/task-evidence.json` (parent acceptance versus worker evidence). Use them for structure, not content to copy. [DESIGN.md](DESIGN.md) records the renderer design; [README.md](README.md) covers install and checks.
+Worked references: `examples/architecture-review.json` (graph collapse, cross-section and mass stacks with code evidence), `examples/atomic-handoff.json` (two-log commit and retry branches), `examples/task-evidence.json` (parent acceptance versus worker evidence). Use them for structure, not content to copy. [DESIGN.md](docs/DESIGN.md) records the renderer design; [README.md](README.md) covers install and checks.

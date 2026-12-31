@@ -37,4 +37,4 @@ Use exact deep-module vocabulary: module, interface, implementation, depth, deep
 
 Place two panels side by side with explicit `at` coordinates in the wide view, and author a `compact` variant that stacks the same nodes and stacks vertically. Keep diagram text at least 12px at 320px width.
 
-See [`examples/architecture-review.json`](examples/architecture-review.json) for a worked Wasmkernel review using graph collapse, cross-section and mass stacks with real code evidence.
+See [`examples/architecture-review.json`](../examples/architecture-review.json) for a worked Wasmkernel review using graph collapse, cross-section and mass stacks with real code evidence.
